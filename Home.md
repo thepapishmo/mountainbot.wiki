@@ -1,0 +1,1 @@
+add mountainbot to your server: https://discordapp.com/api/oauth2/authorize?client_id=572527886058389528&permissions=0&scope=bot
